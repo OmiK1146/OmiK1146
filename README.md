@@ -1,16 +1,13 @@
-## Hi there 👋
+# Ciao 👋
 
-<!--
-**OmiK1146/OmiK1146** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Studente triennale in economia e commercio in UniFi  
+💻 Sto imparando R e Python per analisi economiche 
+🏍️ Appassionato di moto e sport motoristici 
+📊 Mi piace lavorare con dati reali e sperimentare con visualizzazioni
 
-Here are some ideas to get you started:
+Nel mio profilo trovi progetti e piccoli esperimenti in R su:
+- Analisi dei dati economici
+- Automazione nella raccolta dati
+- Statistiche e curiosità sul mondo delle moto
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 Contatti: Email - omar_46@hotmail.it
